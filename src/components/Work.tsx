@@ -2,34 +2,35 @@ import { useState, useCallback } from "react";
 import "./styles/Work.css";
 import WorkImage from "./WorkImage";
 import { MdArrowBack, MdArrowForward } from "react-icons/md";
+import { assetUrl } from "../utils/assetUrl";
 
 const projects = [
   {
     title: "InstaCred Platform",
     category: "Decentralized Micro-Lending Service",
     tools: "TypeScript, ML, LLM, Node.js, MongoDB Atlas, REST APIs",
-    image: "/images/placeholder.webp",
+    image: assetUrl("/images/placeholder.webp"),
     link: "https://github.com/kratikajain143/InstaCred-Platform",
   },
   {
     title: "FindNPark",
     category: "AI-Based Smart Parking Detection",
     tools: "YOLOv8, OpenCV, Computer Vision, Object Detection, IoU Analysis",
-    image: "/images/placeholder.webp",
+    image: assetUrl("/images/placeholder.webp"),
     link: "https://github.com/kratikajain143/Yolo-park",
   },
   {
     title: "Semantic News Search",
     category: "Semantic Search API with Caching",
     tools: "FastAPI, Document Embeddings, Fuzzy Clustering, Semantic Cache",
-    image: "/images/placeholder.webp",
+    image: assetUrl("/images/placeholder.webp"),
     link: "https://github.com/kratikajain143/FastAPI_MLarticle",
   },
   {
     title: "Cinema Finder",
     category: "Movie Discovery Web Application",
     tools: "JavaScript, React, CodeSandbox, UI/UX",
-    image: "/images/placeholder.webp",
+    image: assetUrl("/images/placeholder.webp"),
     link: "https://github.com/kratikajain143/cinema-finder-poc-final",
   },
 ];

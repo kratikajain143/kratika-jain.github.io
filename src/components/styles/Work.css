@@ -107,11 +107,18 @@
   font-size: 15px;
 }
 
-.carousel-image-wrapper {
-  flex: 1;
-  display: flex;
-  justify-content: center;
+.carousel-link {
+  display: inline-flex;
   align-items: center;
+  gap: 6px;
+  margin-top: 20px;
+  font-size: 15px;
+  color: var(--accentColor);
+  transition: opacity 0.3s ease;
+}
+
+.carousel-link:hover {
+  opacity: 0.8;
 }
 
 /* ── Navigation Arrows ── */
@@ -272,15 +279,10 @@
 
 @media only screen and (max-width: 1025px) {
   .carousel-content {
-    flex-direction: column;
     gap: 30px;
   }
 
   .carousel-info {
-    width: 100%;
-  }
-
-  .carousel-image-wrapper {
     width: 100%;
   }
 

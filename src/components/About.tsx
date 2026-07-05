@@ -6,11 +6,13 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I am currently co-founder of CallHQ.ai, building real-time voice AI for
-          businesses. I am a technologist at heart with strong business judgment—
-          I enjoy going from product strategy to hands-on engineering. My background
-          spans leadership at Adobe, founding Broki and CallHQ, and shipping
-          full-stack products end to end.
+          I am a B.Tech student in Business Systems at Vellore Institute of
+          Technology, passionate about Data Science, Machine Learning, and AI.
+          I build full-stack applications and ML-powered systems—from micro-lending
+          platforms with LLM integration to computer vision parking detection and
+          semantic search APIs. Finalist at Yantra Central Hackathon (FinTech track
+          winner) and Ideathon 2024. I am a consistent learner driven to turn ideas
+          into impactful, production-ready solutions.
         </p>
       </div>
     </div>

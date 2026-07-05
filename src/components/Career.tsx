@@ -15,58 +15,58 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Co-Founder</h4>
-                <h5>CallHQ.ai</h5>
+                <h4>Software Development</h4>
+                <h5>Datacom · Forage Simulation</h5>
               </div>
-              <h3>NOW</h3>
+              <h3>FEB 2026</h3>
             </div>
             <p>
-              Building CallHQ.ai, a voice AI platform for
-              automating customer calls, support, and conversions.
+              Completed a job simulation focused on how Datacom&apos;s software
+              development team approaches their work. Reviewed a web application,
+              planned future improvements, identified root causes of bugs, and
+              implemented fixes to improve the application.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Adobe</h4>
-                <h5>6+ years · Noida</h5>
+                <h4>Senior Core Member</h4>
+                <h5>Centre for Social Entrepreneurship &amp; Development</h5>
               </div>
-              <h3>2017–24</h3>
+              <h3>2024–25</h3>
             </div>
             <p>
-              Senior Lead Software Engineer (Feb 2024 – May 2024). Lead Software
-              Engineer (Feb 2021 – Feb 2024). Software Engineer II (Dec 2017 –
-              Feb 2021): internationalization, globalization, and localization for
-              Adobe Technical Communication Suite; functional and linguistic testing
-              strategy; in-house tooling; collaboration with product and engineering
-              for high-quality localized releases.
+              Point of Contact for Startup Street 9.0. Marketed offline events,
+              contributing to club visibility and member engagement across campus
+              entrepreneurship initiatives.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Consultant</h4>
-                <h5>Genpact Headstrong </h5>
+                <h4>B.Tech Business Systems</h4>
+                <h5>Vellore Institute of Technology · CGPA 8.86</h5>
               </div>
-              <h3>2016–17</h3>
+              <h3>2023–27</h3>
             </div>
             <p>
-              Sep 2016 – Nov 2017. Developed and maintained WCF services consumed
-              by the UI; deployment support across environments; NUnit tests and
-              coverage; bug fixes from QA and users; database work.
+              Pursuing B.Tech with Business Systems at VIT, Vellore. Key coursework
+              includes Data Structures &amp; Algorithms, Artificial Intelligence,
+              Database Management, Software Engineering, Data Science &amp;
+              Statistical Modelling, and Computer Networks &amp; Security.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Sf Engineer</h4>
-                <h5>Infogain</h5>
+                <h4>CBSE XII</h4>
+                <h5>Kunwar&apos;s Global School, Lucknow · 93.6%</h5>
               </div>
-              <h3>2013-16</h3>
+              <h3>2023</h3>
             </div>
             <p>
-              Software engineering across enterprise projects, contributing to
-              design, development, and delivery of business applications.
+              Completed senior secondary education with distinction, building a
+              strong foundation in mathematics and science before joining VIT.
             </p>
           </div>
         </div>
